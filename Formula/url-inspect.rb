@@ -1,7 +1,6 @@
 class UrlInspect < Formula
   desc "Inspect HTTP headers, Content Security Policies and TLS certificates"
   homepage "https://github.com/cwoollard/url-inspect"
-  version "0.1.3"
   license "MIT"
 
   on_macos do
